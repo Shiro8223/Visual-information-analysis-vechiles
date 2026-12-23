@@ -1,0 +1,37 @@
+# Visual check of non-body part names on the 10 real vehicle key frames.
+# correct = 1 if the name matches the region. street_vans 846 has body only.
+video,frame,part,kind,correct,note
+street_vans,99,glass_1,glass,1,rear window
+street_vans,99,light_1,light,0,fragment at the outline (background)
+street_vans,99,light_2,light,0,background above the van
+street_vans,99,light_3,light,0,background (tree) at the outline
+street_vans,99,light_4,light,0,background at the outline
+street_vans,787,glass_1,glass,0,shop-window frame behind the van (background in the mask)
+street_vans,787,glass_2,glass,0,shop sign (background in the mask)
+street_vans,787,light_1,light,0,speck at the outline
+street_vans,787,light_2,light,0,speck at the outline
+street_vans,787,light_3,light,0,speck at the outline
+street_vans,787,light_4,light,0,speck at the outline
+street_vans,787,light_5,light,0,speck at the outline
+cobbled_street,116,glass_1,glass,1,rear side window
+cobbled_street,116,glass_2,glass,0,dark trim below the rear window
+cobbled_street,116,wheel_1,wheel,0,tail light
+cobbled_street,116,wheel_2,wheel,0,tail light
+cobbled_street,257,glass_1,glass,0,door handle
+cobbled_street,257,wheel_1,wheel,0,bumper strip
+cobbled_street,257,light_1,light,0,speck on the door
+cobbled_street,257,light_2,light,0,lettering
+cobbled_street,257,light_3,light,0,speck on the door
+cobbled_street,257,light_4,light,0,speck at the outline
+cobbled_street,257,light_5,light,1,tail light at the right edge
+cobbled_street,257,light_6,light,0,speck at the outline
+cobbled_street,257,light_7,light,0,speck at the outline
+cobbled_street,319,glass_1,glass,1,rear window
+cobbled_street,319,light_1,light,1,right tail light
+motorway_m62,251,glass_1,glass,1,windscreen
+motorway_m62,251,wheel_1,wheel,0,lower body and shadow
+motorway_m62,421,glass_1,glass,1,side window
+motorway_m62,421,wheel_1,wheel,0,front grille
+motorway_m62,601,glass_1,glass,1,side window
+night_motorway,400,glass_1,glass,1,windscreen
+night_motorway,400,wheel_1,wheel,0,headlight glare on the road

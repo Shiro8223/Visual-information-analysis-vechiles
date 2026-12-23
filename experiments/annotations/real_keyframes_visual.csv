@@ -1,0 +1,53 @@
+# Visual labels for real key frames (no ground truth for real video).
+# proposed = segmented object, baseline = frame content.
+# labels: vehicle, vehicle_partial, pedestrian, cyclist, static_structure, glare
+# near_duplicate = 1 if within 5 frames of the previous pick
+video,frame,method,label,near_duplicate,note
+street_vans,32,proposed,pedestrian,0,person walking (worker with cart nearby)
+street_vans,45,proposed,pedestrian,0,person walking
+street_vans,99,proposed,vehicle,0,white van with its shadow
+street_vans,143,proposed,static_structure,0,tree tops
+street_vans,194,proposed,static_structure,0,doorway arch close to the camera
+street_vans,197,proposed,static_structure,1,building edge close to the camera
+street_vans,272,proposed,static_structure,0,top of a doorway arch
+street_vans,332,proposed,static_structure,0,building edge
+street_vans,432,proposed,pedestrian,0,distant pedestrian
+street_vans,453,proposed,cyclist,0,cyclist entering at the frame edge
+street_vans,484,proposed,cyclist,0,cyclist
+street_vans,527,proposed,cyclist,0,cyclist
+street_vans,620,proposed,pedestrian,0,woman walking towards the camera
+street_vans,688,proposed,static_structure,0,doorway arch
+street_vans,787,proposed,vehicle_partial,0,DPD van entering; front half segmented
+street_vans,846,proposed,vehicle_partial,0,large van followed by the camera; rear half segmented
+street_vans,963,proposed,static_structure,0,castle tower on the hill
+cobbled_street,116,proposed,vehicle_partial,0,silver car; lower part segmented
+cobbled_street,257,proposed,vehicle_partial,0,postal van; right half segmented
+cobbled_street,319,proposed,vehicle,0,postal van driving away
+motorway_m62,251,proposed,vehicle,0,car; thin leak along a lane marking
+motorway_m62,421,proposed,vehicle,0,car
+motorway_m62,601,proposed,vehicle,0,car
+night_motorway,73,proposed,glare,0,headlight glare on the wet road
+night_motorway,136,proposed,glare,0,headlight glare on the wet road
+night_motorway,245,proposed,glare,0,headlight glare on the wet road
+night_motorway,400,proposed,vehicle_partial,0,car with headlights; glare attached
+night_motorway,496,proposed,glare,0,headlight glare on the wet road
+street_vans,231,baseline,pedestrian,0,worker pushing a cart; parked vans in the background
+street_vans,673,baseline,pedestrian,0,pedestrian close to the camera
+street_vans,674,baseline,pedestrian,1,same pedestrian
+street_vans,675,baseline,pedestrian,1,same pedestrian
+street_vans,676,baseline,pedestrian,1,same pedestrian
+cobbled_street,241,baseline,vehicle_partial,0,postal van cut by the right frame edge
+cobbled_street,242,baseline,vehicle_partial,1,same van
+cobbled_street,243,baseline,vehicle_partial,1,same van
+cobbled_street,244,baseline,vehicle_partial,1,same van
+cobbled_street,246,baseline,vehicle_partial,1,same van
+motorway_m62,17,baseline,vehicle,0,several cars
+motorway_m62,128,baseline,vehicle,0,several cars
+motorway_m62,178,baseline,vehicle,0,several cars
+motorway_m62,405,baseline,vehicle,0,several cars
+motorway_m62,432,baseline,vehicle,0,several cars
+night_motorway,529,baseline,vehicle,0,lorry and cars with lights
+night_motorway,607,baseline,vehicle,0,car headlights
+night_motorway,609,baseline,vehicle,1,same car
+night_motorway,610,baseline,vehicle,1,same car
+night_motorway,611,baseline,vehicle,1,same car
